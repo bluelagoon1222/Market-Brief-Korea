@@ -1,9 +1,11 @@
 name: Telegram Feed
 
+# GitHub schedule runs are throttled (often only 2-3 runs/day despite */10).
+# Once started, a run loops: collect every 10 min for up to ~5h35m, stopping 00:00-06:00 KST.
 on:
   schedule:
-    - cron: "0 21-23 * * *"   # 06:00-08:59 KST
-    - cron: "0 0-14 * * *"    # 09:00-23:59 KST
+    - cron: "*/10 21-23 * * *"   # 06:00-08:59 KST
+    - cron: "*/10 0-14 * * *"    # 09:00-23:59 KST
   workflow_dispatch:
 
 permissions:
@@ -16,20 +18,31 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install requests beautifulsoup4
-      - run: python scripts/scrape.py
+      - name: Collect every 10 minutes
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - name: Commit
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
-          git add data/posts.json
-          git commit -m "feed $(TZ=Asia/Seoul date +%F_%H%M)" || exit 0
-          git pull --rebase
-          git push
+          START=$(date +%s)
+          while true; do
+            T0=$(date +%s)
+            git pull --rebase -q || true
+            python scripts/scrape.py || echo "scrape failed, retry next cycle"
+            git add data/posts.json
+            if git commit -q -m "feed $(TZ=Asia/Seoul date +%F_%H%M)"; then
+              git pull --rebase -q && git push -q || echo "push failed, retry next cycle"
+            fi
+            H=$(TZ=Asia/Seoul date +%-H)
+            ELAPSED=$(( $(date +%s) - START ))
+            if [ "$H" -lt 6 ] || [ "$ELAPSED" -gt 20100 ]; then echo "stop: KST hour=$H elapsed=${ELAPSED}s"; break; fi
+            WAIT=$(( 600 - ($(date +%s) - T0) ))
+            if [ "$WAIT" -gt 30 ]; then sleep "$WAIT"; fi
+          done
