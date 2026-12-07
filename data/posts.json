@@ -21,8 +21,25 @@
    "title": "미래에셋 제약/바이오 김승민"
   }
  },
- "updated": "2026-12-07T13:02+09:00",
+ "updated": "2026-12-07T13:12+09:00",
  "posts": [
+  {
+   "id": 8064,
+   "ch": "globalmktinsight",
+   "uid": "globalmktinsight/8064",
+   "url": "https://t.me/globalmktinsight/8064",
+   "time": "2026-12-07T13:08+09:00",
+   "title": "마켓 뷰 (12월 7일)",
+   "text": "마켓 뷰 (12월 7일)\n▶ Summary: 전강후약?\n-코스피  5,160.43(-81.12p, -1.55%), 코스닥 702.07(-9.32p, -1.31%)\n-외국인 매도∙반도체주 반락..국내 증시 반등 출발 후 하락 전환\n\n· 고려아연: 전주 국제 금값 3.6%..안전자산 선호에 저점서 회복 움직임. 고려아연(+6.03%), TIGER 금은선물(H)(+4.87%)\n· 한국정보인증: 미 국립표준기술연구소 표준 기반 양자내성암호 인증서 6종 상용화..전일 상한가 이어 추가 상승. 한국정보인증(+29.93%)\n· 에이비엘바이오: 이중 항체 면역항암제 후보 물질, 미 FDA서 말단 흑색종 치료제 패스트트랙 지정. 에이비엘바이오(+5.64%)\n\n· 오늘 오전 11시부터 나스닥∙NYSE 계열 ‘아르카’ 야간거래 시작..주 5일∙23시간 거래\n· 트럼프 “미국에 생산시설 구축하지 않으면 최고 300% 관세 부과할 것”\n\n▶ 테마&이슈\n· 귀금속\n- AI 기술주 변동성 확대, 비트코인 급락 등 위험 자산 가격 변동성 확대되며 안전자산 선호 일부 유입..귀금속 가격 저점서 회복\n-TIGER 은액티브(+8.03%), KODEX 은선물(H)(+8.09%), TIGER 골드선물(H)(+4.59%), TIGER 금은선물(H)(+4.81%), RISE 팔라듐선물(H)(+5.90%)\n\n· 보안\n- 기존 암호화 체계 보안 위협 증가 따라 시스템 조사와 교체 위한 개별 기업단에서의 IT∙보안 관련 예산 집행 조기 증가 기대\n- 삼성에스디에스(+6.09%), 지니언스(+18.38%), 한국정보인증(+29.93%), 안랩(+4.27%), 이글루(+14.36%)\n\n· 한한령 완화\n- 최근 급등 후 숨고르기 중이던 한한령 해제∙완화 테마 중 화장품, 항공 등 일부 종목 중심 순환매성 매기 유입\n- 아모레퍼시픽(+2.42%), 에이피알(+0.98%), 실리콘투(+3.39%), LG생활건강(+1.43%), 제주항공(+11.33%), 대한항공(+4.40%)\n\nhttps://securities.miraeasset.com/bbs/download/2148916.pdf?attachmentId=2148916",
+   "links": [
+    "https://securities.miraeasset.com/bbs/download/2148916.pdf?attachmentId=2148916"
+   ],
+   "docs": [],
+   "photo": null,
+   "cat": "한국",
+   "draft": "오늘 오전 국내 증시는 '전강후약?' 흐름으로 코스피 -1.55%, 코스닥 -1.31%를 기록하고 있습니다. 테마로는 귀금속·보안·한한령 완화 쪽이 강세입니다.",
+   "draft_src": "rule"
+  },
   {
    "id": 4915,
    "ch": "bioksm",
@@ -1118,7 +1135,7 @@
     "https://kr.investing.com/indices/kospi-volatility"
    ],
    "docs": [],
-   "photo": "https://cdn5.telesco.pe/file/c69L8_E2QJnGb5jjMv-Sm_fPFI_VEvARIPc3TNlVa7ACRvdT8o0ox7jSp1_KlRGwb8lHkBAFN73Mv42C9OrFb7jH-26TgtwThzrly53Wj_hpqJPsnFh2BXrpLY4KlIc4T9imuHAJiptbO6PyhG0jkevsVIW3qm0b9K8VzpLdLV_vM6P-q1gVqyht_jMT6QxIXtFqCrS1Ov8GHP-ulCF7Db5d9cnPcdMKIRK5bFKQblzz_OYiXIlr_A9i6-ShX_f7T9qk0M_xZLBr5rBBcrvTGwiXCz-vsHPq8vhj_e-vlW0m6M2mXJl0ohQDcy_BVnSz34jp_uwhvqKDK__zGPvoIg.jpg",
+   "photo": "https://cdn5.telesco.pe/file/cBuKlu36FmHTIw8ch3On_sW79sCAV9ssWy_dfJ8j_9hpN7FkLNGpcPM30wjygsaPaYFUHmOfTwRKNem825YdUd_28TNnsILKl37bMcbZjBnsmLKMF3mKdudVOu4LriWF7zEs6BYiPLTT3GSUOrtqjMUgnKvlzIWmyt2U1XhaGdEty64yggY_gmzRmYQ7Xqmi7hG8746VjZcLzqIacydHzR5C9Bt6amX1PZjfD63BPK1sxdRCU87POErlWSKL0dd9hxxTkR5WrOz6nTyTXrftS_xkf4tjkREeITPQ4R0u1uYnoPFq5WLy6X_6J-uUiPjRby4302-H6rHYqCJYTZDPPQ.jpg",
    "cat": "뉴스링크",
    "draft": null,
    "draft_src": null
