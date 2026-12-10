@@ -172,5 +172,19 @@ function toast(s){const t=$('#toast');t.textContent=s;t.style.display='block';cl
 
 load();setInterval(()=>load(false),60000);
 </script>
+<!-- sj-tour: 사용법 안내 (공용 /tour/tour.js) -->
+<script>
+window.SJ_TOUR={key:'market-brief',btn:'header',btnDark:true,
+page:()=>'main',
+pages:{main:{label:'시황 CHECK',steps:[
+{sel:'#chtabs',k:'채널',h:'채널 고르기',p:'미래에셋증권 리서치 텔레그램 채널별로 글을 걸러 봅니다. 숫자는 채널별 글 수입니다.'},
+{sel:'#chips',k:'분류',h:'글 종류 칩',p:'메인 채널을 고르면 글로벌 마켓 브리핑·마켓 클로징 같은 종류별로 다시 걸러 볼 수 있습니다.'},
+{sel:'.stat',k:'새로고침',h:'업데이트 시각 · 새로고침',p:'마지막으로 불러온 시각입니다. [🔄 새로고침]을 누르면 최신 글을 바로 다시 불러옵니다. 새 글이 들어오면 목록 위에 알림 막대가 뜹니다.'},
+{sel:'#list .card',k:'글',h:'글 카드',p:'채널 이름, 올라온 시각, 제목과 본문이 나옵니다.',ul:['펼치기 ▾: 긴 본문 전체 보기','텔레그램 ↗: 원문 글로 이동','주황 상자: AI(인공지능)가 만든 관전포인트·투자 체크포인트 초안']},
+{sel:'#list .card .acts',k:'카톡 공유',h:'카카오톡으로 보내기',p:'세 가지 방식으로 공유합니다.',ul:['1️⃣ 원문만: 글만 보냅니다.','2️⃣ 원문+의견: 위 AI 초안을 붙여 보냅니다 (초안 있는 글만).','3️⃣ 직접 작성: 의견을 고치거나 새로 써서 보냅니다.']}
+]}}};
+</script>
+<script src="/tour/tour.js?v=1" defer></script>
+<!-- /sj-tour -->
 </body>
 </html>
