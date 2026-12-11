@@ -21,7 +21,7 @@
    "title": "미래에셋 제약/바이오 김승민"
   }
  },
- "updated": "2026-12-11T16:58+09:00",
+ "updated": "2026-12-11T16:59+09:00",
  "posts": [
   {
    "id": 3652,
@@ -52,8 +52,8 @@
    "docs": [],
    "photo": "https://cdn5.telesco.pe/file/FUJYHNMTetvp6nWjgQ6_9JZoV2gxdi0dmEw3FHTlmPGo8SOn-jifm57NocCWjJmWsGJdACsiv8EWV2G3Ud8JlNXasKVOi0NAcOOwqtQO594_KIoHwCPY7923XjXzzFLmnLbsj_BTl7uyFLnp5yZDAM9gJQrqWLb3ZK7Yf-27RvF4UKHj3xdXGblQyI8NWjIDg1oh9g7-A6BwPnTElY7E8kfWB0tiEgExpwgXZx3i3qs_uFdEpubEZEi3Ra_GlNkJUK2otroXSSvty6zmmjIcJ36HsCU5JKKla6EbyCeXpS_yEV7JzG_Zovf2f8iISxGq0C-EAOZrUECqly5YT8Xbzw.jpg",
    "cat": "미국",
-   "draft": null,
-   "draft_src": null
+   "draft": "10월 이후 금융환경 악화와 함께 주요 기관들의 AI 투자 전망 하향이 이어지며 AI 산업의 성장 기대가 약해지고 있습니다. 실제로 6월 이후 나스닥100의 12개월 선행 EPS는 21.6% 증가했음에도 PER은 약 30% 하락하며 이익 성장의 지속성에 대한 시장의 평가가 달라졌음을 보여줍니다. 노무라가 AI 서버 출하량 증가율이 2027년 +54%에서 2028년 +3%로 둔화할 것으로 전망하고 골드만삭스도 2028년 범용 메모리 가격 하락을 예상하는 만큼, 시장의 우려가 AI 투자 사이클의 종료 자체보다는 성장의 지속 기간에 집중되고 있다는 점을 참고하실 필요가 있습니다.",
+   "draft_src": "ai"
   },
   {
    "id": 3649,
@@ -461,8 +461,8 @@
    "docs": [],
    "photo": null,
    "cat": "미국",
-   "draft": null,
-   "draft_src": null
+   "draft": "미국 국채 10년물 금리가 4.9593%로 6.2bp 하락하고 달러인덱스가 104.599로 0.14% 내린 가운데, 필라델피아 반도체 지수가 9,228.15로 3.29% 오르며 기술주 중심의 흐름이 나타났습니다. 이에 따라 MSCI 한국지수 ETF가 2.96%, KRX KOSPI 200이 2.44% 상승하고 NDF 환율(1개월물)은 전일 대비 4원 하락 출발이 예상되는 1,317.72원을 기록해 국내 관련 자산에 우호적인 환경이 조성되었습니다. 자산별로는 은(+4.01%), 구리(+1.85%), 금(+1.70%) 등 주요 금속 원자재가 강세를 보인 반면 밀(-2.29%)과 브렌트유(-0.78%)는 약세를 나타냈습니다. 향후 미국 국채 금리의 추가 변동과 주요 원자재 가격 흐름, 그리고 환율 변동 추이를 점검하며 시장에 대응하실 필요가 있습니다.",
+   "draft_src": "ai"
   },
   {
    "id": 4928,
