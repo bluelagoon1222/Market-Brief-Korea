@@ -21,8 +21,41 @@
    "title": "미래에셋 제약/바이오 김승민"
   }
  },
- "updated": "2026-12-16T09:01+09:00",
+ "updated": "2026-12-16T09:11+09:00",
  "posts": [
+  {
+   "id": 3666,
+   "ch": "miraebond",
+   "uid": "miraebond/3666",
+   "url": "https://t.me/miraebond/3666",
+   "time": "2026-12-16T09:06+09:00",
+   "title": "*국고 3년 지표물 금리, 장내에서 3.482%에 거래…3.5%선 하회",
+   "text": "*국고 3년 지표물 금리, 장내에서 3.482%에 거래…3.5%선 하회",
+   "links": [],
+   "docs": [],
+   "photo": null,
+   "cat": "뉴스링크",
+   "draft": null,
+   "draft_src": null
+  },
+  {
+   "id": 8120,
+   "ch": "globalmktinsight",
+   "uid": "globalmktinsight/8120",
+   "url": "https://t.me/globalmktinsight/8120",
+   "time": "2026-12-16T09:02+09:00",
+   "title": "[미래에셋증권] 2027 리서치 포럼",
+   "text": "[미래에셋증권] 2027 리서치 포럼\n\n(12/14) 2027년 글로벌 테크\n- 글로벌 AI: 기업·소비자 AI 수요가 빠르게 늘며 데이터센터 수익성이 확인되고 있으며, 최선호주로 알파벳이 제시\n- 반도체: 빅테크 설비투자와 수주잔고 확대, 메모리·HBM 가격 강세 속에 삼성전자와 SK하이닉스가 유망\n- 중국 반도체: 자국산 정책과 AI 수요가 추론에서 훈련으로 넓어지며 메모리 병목 및 증설 수혜주로 CXMT와 NAUR에 주목\nhttps://youtu.be/CyQyCfYQJa0?si=9DEm3-uIok28n1jp\n\n(12/15) 2027년 글로벌 헬스케어\n- 2026년 리뷰 및 시장 격차: 국내 제약·바이오 시총과 비중이 하락한 반면 미국 헬스케어·바이오텍과 빅파마의 M&A·라이선싱은 활발했으며, 중국의 임상 속도와 기술 이전 경쟁력이 크게 확대\n- 2027년 핵심 트렌드와 신약·CDMO: mRNA 항암백신·ADC·RNA 치료제, 비만 치료제 및 체성분 측정 수요, 국산 신약의 글로벌 상업화와 바이오시밀러·CDMO(올리고 등) 성장 기회가 주목\n- 미용기기·의료기기 및 탑픽: 미용기기는 수익성 조정 후 상업화·수출 회복을, 의료기기·AI는 매출 전환과 임상 입증이 중요하며 셀트리온·한미약품·에스티팜·HK이노엔·파마리서치 등이 탑픽으로 제시\nhttps://youtu.be/TqfJyTQHFP4?si=_DF-WZOCfnp7d71r\n\n※ 16, 17일에도 순차적으로 업데이트(업로드) 예정",
+   "links": [
+    "https://youtu.be/CyQyCfYQJa0?si=9DEm3-uIok28n1jp",
+    "https://youtu.be/TqfJyTQHFP4?si=_DF-WZOCfnp7d71r"
+   ],
+   "docs": [],
+   "photo": null,
+   "cat": "기타",
+   "draft": null,
+   "draft_src": null
+  },
   {
    "id": 8119,
    "ch": "globalmktinsight",
