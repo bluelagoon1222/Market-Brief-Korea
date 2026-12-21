@@ -21,7 +21,7 @@
    "title": "미래에셋 제약/바이오 김승민"
   }
  },
- "updated": "2026-12-21T23:53+09:00",
+ "updated": "2026-12-22T06:06+09:00",
  "posts": [
   {
    "id": 8139,
@@ -88,8 +88,8 @@
    "docs": [],
    "photo": null,
    "cat": "한국",
-   "draft": null,
-   "draft_src": null
+   "draft": "주간 수급에서 외국인은 코스피 현물을 5.4조 원 순매도하고 반도체 업종을 3.2조 원 매도했으나, 코스피 200 선물 시장에서는 2.1조 원 순매수를 확대하며 현·선물 간 엇갈린 흐름을 나타냈습니다. 외국인이 삼성전자(-2.4조 원)와 SK하이닉스(-9,829억 원)를 중심으로 비중을 축소한 반면, 기관은 반도체(9,204억 원), 자동차(3,278억 원), 건강관리(3,265억 원)를 순매수하고 삼성전기 등 일부 종목에는 외국인과 기관의 매수세가 함께 유입되는 차별화가 관찰되었습니다. ETF 시장에서 개인이 한국 주식을 11억 원 순매도하고 해외 주식(955억 원)과 금리물(2,246억 원) 순매수를 확대한 만큼, 코스피 200 선물의 미결제약정(15.5만 계약) 변화와 함께 주요 수급 주체의 업종별 선별 흐름을 점검하며 대응할 필요가 있습니다.",
+   "draft_src": "ai"
   },
   {
    "id": 4940,
@@ -140,8 +140,8 @@
    "docs": [],
    "photo": null,
    "cat": "기타",
-   "draft": null,
-   "draft_src": null
+   "draft": "일본 12월 기준금리가 1.50%로 인상되고 미국 11월 잠정주택판매가 -0.6% MoM을 기록하는 등 주요국의 통화정책과 경제지표 발표가 복합적인 영향을 미쳤습니다. 상품 시장에서는 금(-1.5%)과 은(-1.3%)을 비롯한 귀금속이 약세를 나타낸 반면 커피(+1.8%), 아연(+1.4%), 대두(+0.9%) 등 일부 품목은 상승세를 보이며 자산별로 엇갈린 흐름을 보였습니다. 독일 11월 PPI가 +8.5% YoY를 기록하는 등 인플레이션 관련 지표와 주요국 경기 지표의 추이를 지속해서 확인하며 포트폴리오의 가격 변동성을 점검해 나갈 필요가 있겠습니다.",
+   "draft_src": "ai"
   },
   {
    "id": 3681,
@@ -222,8 +222,8 @@
    "docs": [],
    "photo": null,
    "cat": "미국",
-   "draft": null,
-   "draft_src": null
+   "draft": "미국 국채 10년물 금리가 4.9752%(-1.4bp)로 소폭 낮아진 가운데 나스닥(+1.92%)과 S&P500(+1.46%), DOW(+1.23%) 등 미국 증시가 전반적으로 상승세를 나타냈습니다. 반면 달러인덱스가 106.292(+0.23%)를 기록하면서 금(-1.52%)과 은(-1.33%) 등 주요 상품이 하락했고, MSCI 한국지수 ETF(-2.64%)도 약세를 보였습니다. 투자자분들께서는 전일 대비 1원 하락 출발이 예상되는 NDF 환율(1개월물) 1,343.17원과 필라델피아 반도체 지수(+0.14%)의 흐름을 확인하시며 시장 흐름을 점검해 가실 필요가 있습니다.",
+   "draft_src": "ai"
   },
   {
    "id": 3372,
@@ -481,8 +481,8 @@
    "docs": [],
    "photo": null,
    "cat": "중국",
-   "draft": null,
-   "draft_src": null
+   "draft": "미 연은 총재들이 12월 25bp 인상 지지와 함께 물가의 2% 목표 복귀를 위해 2027년 몇 차례 추가 인상 가능성을 언급하며 긴축적 통화정책의 필요성을 강조했습니다. 특히 관세나 유가 같은 공급 충격에 더해 AI 데이터센터 투자 확대와 기술 관련 상품의 가격 상승이 새로운 수요 측 물가 압력으로 지목된 점을 투자 시 염두에 둘 필요가 있습니다. 향후 금리 조정 속도는 물가가 다시 2%를 향해 둔화하는지에 달려 있는 만큼, 점진적 금리 인상 가능성과 광범위한 물가 압력의 지속 여부를 주요 변수로 확인하며 대응하실 것을 권해 드립니다.",
+   "draft_src": "ai"
   },
   {
    "id": 3674,
@@ -2558,7 +2558,7 @@
    "text": "미 국채 커브는 불 플랫 마감",
    "links": [],
    "docs": [],
-   "photo": "https://cdn5.telesco.pe/file/Y_3UeTGZoGSiMZ9SwPp2UImRG55QAYHieM0i-ZYyPXnALJ4d4iTewapWcCiokbTo5hJTj75qpmIk-U228EC19DT-gHIiAJMauooClJDhSfhuei360JMfiMrE4zYl8k-nSBkyrDNc_DiV-ANpsAsWMGI0zmAL0bp34n52MVFZs-hkcu0Q_bjsR0p952fofk03hYYaJ9RxpfwP2MazDlkMLa2-uT1tkzwGdFsGTOa9P7J_LJkt7V_kZ6Rqkp_I3r2uUnmM05jIh1Kg4pAmD9LbxfMqKHbAAn7Y-f-TdbhhTYhW2mRW1fyE4u4aXpfQ0GBsAOpuRPxuaKr4vBxk791W-Q.jpg",
+   "photo": "https://cdn5.telesco.pe/file/Bb_4rW4w6XNsRArhMjKE0Ree7H7b1HDRTwI_usG7CHbP0PkzXbaJtO5_D48XTR--pYc0H1OXYp9-ptIm_7s2me3Vs_d-vBzRdFBdDhAK8_Uf2GAuK8uR0IEClaXGZ1MamqORB-d5Yn-aCTi6dzUfXKlQVOpRfaykXz7Zdj7UoiGc4MBE91k4_nzWkLVFIAbNj1ndrGUwEx_zfVhkL7sZ7aWX37j1HkoBNFJNU_1fgABjtcjv5_w241JKXgDbowVyQf09WyoikABwE1QUo4xflSNn0fwjQCTdgH_jkOKhqjiNHAPEvcaZbp3RAPm_C8hcqwzPTwqxgAurx7hI90LvlQ.jpg",
    "cat": "뉴스링크",
    "draft": null,
    "draft_src": null
